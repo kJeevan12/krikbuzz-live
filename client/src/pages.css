@@ -1,0 +1,576 @@
+/* My matches, Settings and responsive fixes. Loaded after theme.css. */
+.heading-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.page-stack {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.page-stack h2 {
+  font-size: 17px;
+  margin: 6px 0 0;
+}
+
+.page-stack .panel {
+  padding: 20px;
+}
+
+.page-stack h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.empty-note {
+  margin: 0;
+  padding: 18px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.match-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px 20px;
+  align-items: center;
+}
+
+.match-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.match-card-score {
+  text-align: right;
+}
+
+.match-card-score b {
+  display: block;
+  font: 700 30px 'Space Grotesk', sans-serif;
+}
+
+.match-card-score span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.match-card-state,
+.match-card-actions {
+  grid-column: 1/-1;
+}
+
+.match-card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.match-card-actions button {
+  min-height: 42px;
+  width: auto;
+  margin: 0;
+  padding: 0 18px;
+}
+
+.settings-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.setting-row b {
+  display: block;
+  font-size: 14px;
+}
+
+.setting-row small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.setting-row input {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  accent-color: #1d4ed8;
+}
+
+.settings-grid form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-items: start;
+}
+
+.settings-grid form label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  width: 100%;
+}
+
+.settings-grid form input {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 16px;
+  background: #fff;
+  color: #17203a;
+}
+
+.settings-grid form button,
+.settings-grid .logout {
+  min-height: 42px;
+  padding: 0 18px;
+  width: auto;
+}
+
+.feed-list.all {
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.over-strip {
+  flex-wrap: wrap;
+}
+
+.large-text .content {
+  zoom: 1.12;
+}
+
+.calm *,
+.calm *::before,
+.calm *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (min-width: 761px) {
+  .sidebar>.nav-item.active {
+    background: #fff;
+    color: #1d4ed8;
+    box-shadow: inset 0 0 0 2px #93b4f5;
+  }
+}
+
+@media (max-width: 760px) {
+  .sidebar>.nav-item.active {
+    background: #fff;
+    color: #1d4ed8;
+  }
+
+  .sidebar>.nav-item.active svg {
+    color: #1d4ed8;
+  }
+
+  .sidebar {
+    overflow-y: auto;
+    padding-bottom: 110px;
+  }
+
+  .page-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .content {
+    padding-bottom: 110px;
+  }
+}
+
+.app-shell[data-page=matches] .heading-actions,
+.app-shell[data-page=settings] .heading-actions,
+.app-shell[data-page=settings] .page-heading .eyebrow {
+  display: none;
+}
+
+/* Alignment: one spacing scale, equal-height columns and shared edges in every module */
+.content {
+  --gap: 16px;
+}
+
+.page-heading {
+  align-items: center;
+  margin-bottom: var(--gap);
+}
+
+.match-hero,
+.stat-grid,
+.two-col,
+.lower-grid,
+.quick-actions,
+.prediction-banner,
+.prediction-layout,
+.leader-hero,
+.podium,
+.leaderboard-table,
+.chat-layout,
+.assistant-layout,
+.page-stack {
+  margin: 0 0 var(--gap);
+}
+
+.stat-grid,
+.two-col,
+.lower-grid,
+.quick-actions,
+.prediction-layout,
+.chat-layout,
+.assistant-layout {
+  gap: var(--gap);
+  align-items: stretch;
+}
+
+.two-col>.panel,
+.lower-grid>.panel,
+.prediction-layout>.panel,
+.chat-layout>.panel,
+.assistant-layout>.panel {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.leaderboard-table {
+  padding: 20px;
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-layout>.chat-panel {
+  padding: 0;
+  overflow: hidden;
+}
+
+.chat-head {
+  border-radius: 0;
+}
+
+.match-teams {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--gap);
+}
+
+.match-teams .team {
+  justify-self: start;
+}
+
+.match-teams .right-team {
+  justify-self: end;
+  text-align: right;
+}
+
+.score-block {
+  text-align: center;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+}
+
+.load-more,
+.commentary-panel>.load-more,
+.players-panel>.ai-comment,
+.prediction-teaser>.primary-btn,
+.prediction-side>.text-btn,
+.chat-foot {
+  margin-top: auto;
+}
+
+.prediction-side>.text-btn {
+  align-self: flex-start;
+  padding-left: 0;
+}
+
+.chat-messages {
+  flex: 1;
+}
+
+.quick-actions>button {
+  margin: 0;
+  min-height: 72px;
+}
+
+.podium {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 200px));
+  justify-content: center;
+  align-items: end;
+  gap: var(--gap);
+}
+
+.podium-person {
+  width: auto;
+  min-width: 0;
+  text-align: center;
+}
+
+.podium-person.p1 {
+  order: 2;
+}
+
+.podium-person.p2 {
+  order: 1;
+}
+
+.podium-person.p3 {
+  order: 3;
+}
+
+.leader-table-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) 1fr 1fr 80px;
+  align-items: center;
+  gap: 12px;
+}
+
+.leader-table-row>:last-child {
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .content {
+    --gap: 12px;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+  }
+
+  .two-col,
+  .lower-grid,
+  .prediction-layout,
+  .chat-layout,
+  .assistant-layout,
+  .quick-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .two-col>.panel,
+  .lower-grid>.panel,
+  .prediction-layout>.panel,
+  .assistant-layout>.panel,
+  .leaderboard-table {
+    padding: 14px;
+  }
+
+  .match-teams {
+    gap: 8px;
+  }
+
+  .leader-table-row {
+    grid-template-columns: minmax(0, 1fr) 56px;
+    gap: 8px;
+  }
+
+  .leader-table-row>:nth-child(2),
+  .leader-table-row>:nth-child(3) {
+    display: none;
+  }
+
+  .podium {
+    gap: 8px;
+  }
+}
+
+.chat-layout>.chat-panel .chat-head {
+  padding: 16px 20px;
+}
+
+.chat-layout>.chat-panel .chat-notice {
+  margin: 12px 16px 0;
+}
+
+.chat-layout>.chat-panel .chat-compose {
+  margin: 12px 16px 0;
+}
+
+.chat-layout>.chat-panel .chat-foot {
+  margin: auto 16px 0;
+  padding: 10px 0 14px;
+}
+
+.chat-layout>.chat-panel .chat-compose {
+  margin-top: auto;
+}
+
+.chat-layout>.chat-panel .chat-foot {
+  margin-top: 0;
+}
+
+/* Boxed layout: a complete line on all four sides of every module, square corners, full width */
+.app-shell .content :is(.page-heading, .match-hero, .stat-card, .panel, .quick-actions>button, .prediction-banner, .leader-hero, .podium) {
+  border: 2px solid #93b4f5;
+  border-radius: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.app-shell .content :is(.page-heading) {
+  padding: 14px 20px;
+  background: #fff;
+}
+
+.app-shell .content .podium {
+  padding: 20px 20px 0;
+  background: #fff;
+}
+
+.app-shell .content :is(.current-ball, .over-strip, .feed-item, .player-table, .bowler-card, .ai-comment, .scoring-note, .tip-box, .chat-notice, .community-note, .grounding, .setting-row, .record-grid, .snapshot-line, .activity-stat) {
+  border: 1px solid #cbd9f7;
+  border-radius: 0;
+}
+
+.app-shell .content :is(.feed-item, .setting-row, .snapshot-line, .activity-stat, .over-strip) {
+  padding: 10px 12px;
+  margin: 0 0 8px;
+}
+
+.app-shell .content :is(button, input) {
+  border-radius: 0;
+}
+
+.app-shell .main {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell .content {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.content>* {
+  flex: none;
+}
+
+.content>footer {
+  margin-top: auto;
+}
+
+@media (max-width: 760px) {
+  .app-shell .content :is(.page-heading) {
+    padding: 12px;
+  }
+
+  .app-shell .content .podium {
+    padding: 12px 8px 0;
+  }
+}
+
+/* The last module on a short page stretches down to the footer */
+.content>:is(.chat-layout, .assistant-layout, .prediction-layout, .leaderboard-table) {
+  flex: 1 0 auto;
+}
+
+.content>.settings-grid {
+  flex: 1 0 auto;
+  align-items: stretch;
+  align-content: stretch;
+}
+
+/* Inner boxes: every item inside a module gets its own complete square outline */
+.app-shell .content :is(.panel-head, .stat-top, .stat-card>b, .stat-card>small, .player-row, .mini-rank, .leader-table-row, .chat-trending>div, .record-grid>div, .progress-title, .podium-person, .match-card-score, .match-card-state, .settings-grid form) {
+  border: 1px solid #cbd9f7;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.app-shell .content :is(.panel-head, .stat-top, .stat-card>b, .stat-card>small, .progress-title, .match-card-state, .settings-grid form) {
+  padding: 8px 10px;
+  margin: 0 0 8px;
+}
+
+.app-shell .content :is(.stat-top, .stat-card>b, .stat-card>small) {
+  margin: 0;
+  width: 100%;
+}
+
+.app-shell .content :is(.mini-rank, .chat-trending>div, .leader-table-row) {
+  padding: 9px 10px;
+  margin: 0 0 6px;
+}
+
+.app-shell .content :is(.player-row) {
+  padding-left: 8px;
+  padding-right: 8px;
+  margin: 0 0 4px;
+}
+
+.app-shell .content .podium-person {
+  padding: 10px 8px 0;
+}
+
+.app-shell .content .record-grid {
+  gap: 8px;
+  border: 0;
+}
+
+.app-shell .content .record-grid>div {
+  padding: 10px;
+}
+
+.app-shell .content :is(.feed-result, .ball-chip, .ball-number, .player-avatar, .rank-avatar, .chat-avatar, .chat-bubble, .need, .outline-btn, .quick-icon) {
+  border-radius: 0;
+}
+
+/* On the blue boxes the inner lines are white */
+.app-shell .content :is(.hero-top, .hero-bottom, .match-teams .team, .score-block, .countdown) {
+  border: 1px solid #ffffff80;
+  border-radius: 0;
+  padding: 10px 12px;
+}
+
+.app-shell .content .match-teams .team {
+  width: 100%;
+  justify-self: stretch;
+  align-self: stretch;
+}
+
+.app-shell .content .match-teams .right-team {
+  justify-content: flex-end;
+}
+
+@media (max-width: 760px) {
+  .app-shell .content :is(.hero-top, .hero-bottom, .match-teams .team, .score-block) {
+    padding: 6px;
+  }
+}
