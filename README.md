@@ -21,8 +21,8 @@ API: `http://localhost:4000`; health: `GET /api/health`; WebSocket: `ws://localh
 - After registration, use the same email and password to log in.
 
 ### Admin Login
-- Email: admin@krikbuzz.local
-- Password: ChangeMe123!
+- Email: admin@gmail.com
+- Password: admin@12
 
 ## Start frontend
 In another terminal:
